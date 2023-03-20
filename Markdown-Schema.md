@@ -127,4 +127,4 @@ To make `AcmeSchemaProvider` discoverable, create a provider configuration file 
 com.acme.AcmeSchemaProvider
 ```
 
-Example project for this example can be found from [org.lwdita-sample GitHub project](https://github.com/jelovirt/org.lwdita-sample). It contains a Gradle build to compile the code and package it into a DITA-OT plug-in.
+Project for this example can be found from [org.lwdita-sample GitHub project](https://github.com/jelovirt/org.lwdita-sample). It contains a Gradle build to compile the code and package it into a DITA-OT plug-in.
