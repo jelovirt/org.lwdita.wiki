@@ -88,7 +88,7 @@ public class AcmeSchemaProvider implements SchemaProvider {
     @Override
     public MarkdownParser createMarkdownParser(URI schema) {
         return new MarkdownParserImpl(new MutableDataSet()
-                // See https://github.com/vsch/flexmark-java/wiki/Extensions#definition-lists
+                // See https://github.com/vsch/flexmark-java/wiki/Extensions
                 .set(Parser.EXTENSIONS, asList(
                         AbbreviationExtension.create(),
                         AnchorLinkExtension.create(),
