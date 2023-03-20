@@ -49,15 +49,27 @@ Custom schema configurations are defined using Java [`ServiceLoader`](https://do
 
 Example customization for `urn:acme:dita:custom` schema.
 
-`src/main/java/com/acme/AcmeSchemaProvider.java`:
+Create `src/main/java/com/acme/AcmeSchemaProvider.java` that is a class that extends `SchemaProvider` to define which scheme is defined and what customization options is uses:
+
 ```java
 package com.acme;
 
+import com.elovirta.dita.markdown.DitaRenderer;
+import com.elovirta.dita.markdown.MarkdownParser;
+import com.elovirta.dita.markdown.MarkdownParserImpl;
 import com.elovirta.dita.markdown.SchemaProvider;
-
 import com.vladsch.flexmark.ext.abbreviation.AbbreviationExtension;
-// …
 import com.vladsch.flexmark.ext.anchorlink.AnchorLinkExtension;
+import com.vladsch.flexmark.ext.attributes.AttributesExtension;
+import com.vladsch.flexmark.ext.autolink.AutolinkExtension;
+import com.vladsch.flexmark.ext.definition.DefinitionExtension;
+import com.vladsch.flexmark.ext.footnotes.FootnoteExtension;
+import com.vladsch.flexmark.ext.gfm.strikethrough.StrikethroughSubscriptExtension;
+import com.vladsch.flexmark.ext.ins.InsExtension;
+import com.vladsch.flexmark.ext.jekyll.tag.JekyllTagExtension;
+import com.vladsch.flexmark.ext.superscript.SuperscriptExtension;
+import com.vladsch.flexmark.ext.tables.TablesExtension;
+import com.vladsch.flexmark.ext.yaml.front.matter.YamlFrontMatterExtension;
 import com.vladsch.flexmark.parser.Parser;
 import com.vladsch.flexmark.util.data.MutableDataSet;
 
@@ -76,6 +88,7 @@ public class AcmeSchemaProvider implements SchemaProvider {
     @Override
     public MarkdownParser createMarkdownParser(URI schema) {
         return new MarkdownParserImpl(new MutableDataSet()
+                // See https://github.com/vsch/flexmark-java/wiki/Extensions#definition-lists
                 .set(Parser.EXTENSIONS, asList(
                         AbbreviationExtension.create(),
                         AnchorLinkExtension.create(),
@@ -94,15 +107,24 @@ public class AcmeSchemaProvider implements SchemaProvider {
                 .set(TablesExtension.APPEND_MISSING_COLUMNS, false)
                 .set(TablesExtension.DISCARD_EXTRA_COLUMNS, true)
                 .set(TablesExtension.HEADER_SEPARATOR_COLUMN_MATCH, true)
-                .set(DitaRenderer.SHORTDESC_PARAGRAPH, true)
+                // See https://github.com/jelovirt/org.lwdita/wiki/Configuring-Options
+                .set(DitaRenderer.FIX_ROOT_HEADING, false)
+                .set(DitaRenderer.SHORTDESC_PARAGRAPH, false)
+                .set(DitaRenderer.ID_FROM_YAML, false)
+                .set(DitaRenderer.LW_DITA, false)
+                .set(DitaRenderer.SPECIALIZATION, false)
+                .set(DitaRenderer.SPECIALIZATION_CONCEPT, false)
+                .set(DitaRenderer.SPECIALIZATION_TASK, false)
+                .set(DitaRenderer.SPECIALIZATION_REFERENCE, false)
                 .toImmutable());
     }
 }
 ```
 
-`src/test/resources/META-INF/services/com.elovirta.dita.markdown.SchemaProvider`:
+To make `AcmeSchemaProvider` discoverable, create a provider configuration file `src/test/resources/META-INF/services/com.elovirta.dita.markdown.SchemaProvider`:
+
 ```
 com.acme.AcmeSchemaProvider
 ```
 
-Packaging the code into a DITA-OT plug-in follows [Adding a Java library to the classpath](https://www.dita-ot.org/dev/topics/plugin-javalib.html) documentation.
+Example project for this example can be found from [org.lwdita-sample GitHub project](https://github.com/jelovirt/org.lwdita-sample)
