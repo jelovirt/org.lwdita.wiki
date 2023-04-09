@@ -193,6 +193,8 @@ Table cells may only contain inline content and column spans; block content and 
 
 ## Markdown DITA Map Syntax
 
+Since LwDITA 5.1, requires DITA-OT 4.1 or newer.
+
 DITA Map documents in Markdown syntax are written using schema for maps:
 
 ```markdown
