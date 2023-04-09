@@ -212,9 +212,61 @@ $schema: urn:oasis:names:tc:dita:xsd:map.xsd
   <topicref href="topic.dita" navtitle="Topic title">
     <topicref href="nested.dita" navtitle="Nested title"/>
   </topicref>
+</map>
 ```
 
 ### Key Definitions
+
+Key definitions are written in using [link reference definitions](https://spec.commonmark.org/0.30/#link-reference-definition).
+
+```markdown
+---
+$schema: urn:oasis:names:tc:dita:xsd:map.xsd
+---
+
+[key-name]: topic.md
+```
+
+```xml
+<map>
+  <keydef href="topic.dita" navtitle="Topic title"/>
+</map>
+```
+
+### Relationship Tables
+
+Relationship tables are tables with links inside cells.
+
+```markdown
+---
+$schema: urn:oasis:names:tc:dita:xsd:map.xsd
+---
+
+| [Help](topic.md)  |                           |
+|-------------------|---------------------------|
+| [Topic](topic.md) | [Reference](reference.md) |
+```
+
+```xml
+<map>
+  <reltable>
+    <relheader>
+      <relcolspec>
+        <topicref href="help.dita"/>
+      </relcolspec>
+      <relcolspec/>
+    </relheader>
+    <relrow>
+      <relcell>
+        <topicref href="topic.dita"/>
+      </relcell>
+      <relcell>
+        <topicref href="reference.dita"/>
+      </relcell>
+    </relrow>
+  </reltable>
+</map>
+```
 
 ## Common Markdown Syntax
 
