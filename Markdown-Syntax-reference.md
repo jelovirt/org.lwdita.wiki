@@ -219,7 +219,7 @@ Bulleted list items create `topicref` elements. Ordered list items create `topic
 
 ### Key Definitions
 
-Key definitions are written in using [link reference definitions](https://spec.commonmark.org/0.30/#link-reference-definition).
+Key definitions are written in using [link reference definitions].
 
 ```markdown
 ---
@@ -341,7 +341,7 @@ An inline ![Alt](test.jpg).
 
 ### Key references
 
-Key reference can be used with [shortcut reference links](https://spec.commonmark.org/0.18/#shortcut-reference-link):
+Key reference can be used with [shortcut reference links]:
 
 ```markdown
 [key]
@@ -501,3 +501,5 @@ workflow: review
 [pandoc_metadata_block]: https://pandoc.org/MANUAL.html#extension-yaml_metadata_block 'pandoc_metadata_block'
 [MultiMarkdown]: https://fletcherpenney.net/multimarkdown/ 'MultiMarkdown'
 [YAML]: https://www.yaml.org/ 'YAML'
+[link reference definitions](https://spec.commonmark.org/0.30/#link-reference-definition)
+[shortcut reference links](https://spec.commonmark.org/0.30/#shortcut-reference-link)
