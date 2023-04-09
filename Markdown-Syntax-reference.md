@@ -191,6 +191,31 @@ Tables use [MultiMarkdown] table extension format:
 
 Table cells may only contain inline content and column spans; block content and row spans are not supported by Markdown DITA.
 
+## Markdown DITA Map Syntax
+
+DITA Map documents in Markdown syntax are written using schema for maps:
+
+```markdown
+---
+$schema: urn:oasis:names:tc:dita:xsd:map.xsd
+---
+
+# Map title
+
+* [Topic title](topic.md)
+  * [Nested title](nested.md)
+```
+
+```xml
+<map>
+  <title>Map Title</title>
+  <topicref href="topic.dita" navtitle="Topic title">
+    <topicref href="nested.dita" navtitle="Nested title"/>
+  </topicref>
+```
+
+### Key Definitions
+
 ## Common Markdown Syntax
 
 The following common Markdown constructs are processed in the same way for both `mdita` and `markdown` topics.
