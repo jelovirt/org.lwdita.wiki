@@ -215,6 +215,8 @@ $schema: urn:oasis:names:tc:dita:xsd:map.xsd
 </map>
 ```
 
+Bulleted list items create `topicref` elements. Ordered list items create `topicref` elements with `collection-type="sequence"`.
+
 ### Key Definitions
 
 Key definitions are written in using [link reference definitions](https://spec.commonmark.org/0.30/#link-reference-definition).
