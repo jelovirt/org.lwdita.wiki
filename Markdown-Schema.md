@@ -12,7 +12,7 @@ Shortdesc content.
 Body content.
 ```
 
-The `$schema` value is URI that is mapped to a parser configuration. If the URI specifies e.g. an XML Schema or RELAX NG schema, validation may take place but the URI may also simply be an identifier for parser configuration.
+The `$schema` value is URI that is mapped to a parser configuration. This defined which the document should be parsed, i.e. which Markdown flavour it uses. Markdown schema definition is similar to XML document type declaration or `<?xml-model?>` processing instruction where the document defines how it should be optionally validated.
 
 The `$schema` key must be the first key in the YAML header.
 
