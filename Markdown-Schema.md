@@ -1,3 +1,5 @@
+> Since 5.0
+
 The `MarkdownReader` class supports `$schema` YAML key to define parsing and conversion to DITA.
 
 ```markdown
