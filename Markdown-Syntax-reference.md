@@ -191,6 +191,36 @@ Tables use [MultiMarkdown] table extension format:
 
 Table cells may only contain inline content and column spans; block content and row spans are not supported by Markdown DITA.
 
+### Notes
+
+Notes can be written using [admonition extension](https://squidfunk.github.io/mkdocs-material/reference/admonitions/) of Material for MkDocs.
+
+```md
+!!! note
+
+    Note content.
+```
+
+```xml
+<note>
+  <p>Note Content.</p>
+</note>
+```
+
+Different note types can be defined by changing the type qualifier.
+
+```md
+!!! info
+
+    Info content.
+```
+
+```xml
+<note type="info">
+  <p>Info Content.</p>
+</note>
+```
+
 ## Markdown DITA Map Syntax
 
 Since LwDITA 5.1, requires DITA-OT 4.1 or newer.
