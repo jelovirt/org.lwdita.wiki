@@ -187,6 +187,20 @@ An inline ![Alt](test.jpg).
 </fig>
 ```
 
+### Key references
+
+Key reference can be used with [shortcut reference links]:
+
+```markdown
+[key]
+![image-key]
+```
+
+```xml
+<xref keyref="key"/>
+<image keyref="image-key"/>
+```
+
 ### Inline
 
 The following inline elements are supported:
