@@ -225,20 +225,6 @@ Different note types can be defined by changing the type qualifier.
 </note>
 ```
 
-### Key references
-
-Key reference can be used with [shortcut reference links]:
-
-```markdown
-[key]
-![image-key]
-```
-
-```xml
-<xref keyref="key"/>
-<image keyref="image-key"/>
-```
-
 ## Markdown DITA Map Syntax
 
 > Since LwDITA 5.1, requires DITA-OT 4.1 or newer.
@@ -387,6 +373,20 @@ An inline ![Alt](test.jpg).
     <alt>Alt</alt>
   </image>
 </fig>
+```
+
+### Key references
+
+Key reference can be used with [shortcut reference links]:
+
+```markdown
+[key]
+![image-key]
+```
+
+```xml
+<xref keyref="key"/>
+<image keyref="image-key"/>
 ```
 
 ### Inline
