@@ -229,7 +229,7 @@ Different note types can be defined by changing the type qualifier.
 
 > Since LwDITA 5.1, requires DITA-OT 4.1 or newer.
 
-DITA Map documents in Markdown syntax are written using schema for maps:
+DITA Map documents in Markdown syntax are written using [schema] for maps:
 
 ```markdown
 ---
@@ -539,5 +539,5 @@ workflow: review
 [YAML]: https://www.yaml.org/ 'YAML'
 [link reference definitions]: https://spec.commonmark.org/0.30/#link-reference-definition
 [shortcut reference links]: https://spec.commonmark.org/0.30/#shortcut-reference-link
-[schemas]: Markdown-Schema
+[schema]: Markdown-Schema
 [built-in schemas]: Markdown-Schema#built-in-schemas
