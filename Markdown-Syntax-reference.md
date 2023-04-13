@@ -538,5 +538,6 @@ workflow: review
 [MultiMarkdown]: https://fletcherpenney.net/multimarkdown/ 'MultiMarkdown'
 [YAML]: https://www.yaml.org/ 'YAML'
 [link reference definitions]: https://spec.commonmark.org/0.30/#link-reference-definition
-[shortcut: Markdown-Schema
-[built-in schemas]: https://github.com/jelovirt/org.lwdita/wiki/Markdown-Schema#built-in-schemas
+[shortcut reference links]: https://spec.commonmark.org/0.30/#shortcut-reference-link
+[schemas]: Markdown-Schema
+[built-in schemas]: Markdown-Schema#built-in-schemas
