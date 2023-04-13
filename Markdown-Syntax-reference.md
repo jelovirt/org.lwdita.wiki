@@ -119,6 +119,8 @@ Context
 </task>
 ```
 
+The other way to use specialization types is by defining a [schema] for the document. See [built-in schemas].
+
 ### Sections
 
 The following class values in [header_attributes] have a special meaning on header levels other than 1:
@@ -535,5 +537,6 @@ workflow: review
 [pandoc_metadata_block]: https://pandoc.org/MANUAL.html#extension-yaml_metadata_block 'pandoc_metadata_block'
 [MultiMarkdown]: https://fletcherpenney.net/multimarkdown/ 'MultiMarkdown'
 [YAML]: https://www.yaml.org/ 'YAML'
-[link reference definitions](https://spec.commonmark.org/0.30/#link-reference-definition)
-[shortcut reference links](https://spec.commonmark.org/0.30/#shortcut-reference-link)
+[link reference definitions]: https://spec.commonmark.org/0.30/#link-reference-definition
+[shortcut: Markdown-Schema
+[built-in schemas]: https://github.com/jelovirt/org.lwdita/wiki/Markdown-Schema#built-in-schemas
