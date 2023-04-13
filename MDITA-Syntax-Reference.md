@@ -187,20 +187,6 @@ An inline ![Alt](test.jpg).
 </fig>
 ```
 
-### Key references
-
-Key reference can be used with [shortcut reference links](https://spec.commonmark.org/0.18/#shortcut-reference-link):
-
-```markdown
-[key]
-![image-key]
-```
-
-```xml
-<xref keyref="key"/>
-<image keyref="image-key"/>
-```
-
 ### Inline
 
 The following inline elements are supported:
