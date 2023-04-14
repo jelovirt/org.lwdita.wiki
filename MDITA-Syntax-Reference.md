@@ -118,6 +118,30 @@ MultiMarkdown tables are converted to DITA `<simpletable>` elements.
 
 Table cells may only contain inline content.
 
+## Markdown DITA Map Syntax
+
+> Since 5.2, requires DITA-OT 4.1 or newer.
+
+DITA Map documents in MDITA syntax need to use file name extension `mditamap`:
+
+```markdown
+# Map title
+
+* [Topic title](topic.md)
+  * [Nested title](nested.md)
+```
+
+```xml
+<map>
+  <title>Map Title</title>
+  <topicref href="topic.dita" navtitle="Topic title">
+    <topicref href="nested.dita" navtitle="Nested title"/>
+  </topicref>
+</map>
+```
+
+Bulleted and ordered list items create `topicref` elements.
+
 ## Common Markdown Syntax
 
 The following common Markdown constructs are processed in the same way for both `mdita` and `markdown` topics.
@@ -137,7 +161,7 @@ baz
 
 ### Links
 
-The format of local link targets is detected based on file extension. The following extensions are treated as DITA files:
+The format of local link targets is detected based on file name extension. The following extensions are treated as DITA files:
 
 | extension   | format     |
 | ----------- | ---------- |
@@ -146,7 +170,7 @@ The format of local link targets is detected based on file extension. The follow
 | `.md`       | `markdown` |
 | `.markdown` | `markdown` |
 
-All other link targets use `format` from file extension and are treated as non-DITA files. Absolute links targets are treated as external scope links:
+All other link targets use `format` from file name extension and are treated as non-DITA files. Absolute links targets are treated as external scope links:
 
 ```markdown
 [Markdown](test.md)
