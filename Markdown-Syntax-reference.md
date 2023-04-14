@@ -325,7 +325,7 @@ baz
 
 ### Links
 
-The format of local link targets is detected based on file extension. The following extensions are treated as DITA files:
+The format of local link targets is detected based on file name extension. The following extensions are treated as DITA files:
 
 | extension   | format     |
 | ----------- | ---------- |
@@ -334,7 +334,7 @@ The format of local link targets is detected based on file extension. The follow
 | `.md`       | `markdown` |
 | `.markdown` | `markdown` |
 
-All other link targets use `format` from file extension and are treated as non-DITA files. Absolute links targets are treated as external scope links:
+All other link targets use `format` from file name extension and are treated as non-DITA files. Absolute links targets are treated as external scope links:
 
 ```markdown
 [Markdown](test.md)
