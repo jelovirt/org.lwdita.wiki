@@ -1,6 +1,6 @@
 # Requirements
 
-DITA-OT 2.2 is required. Earlier versions of DITA-OT do not have the required extension points.
+DITA-OT 2.2 or newer is required; earlier versions of DITA-OT do not have the required extension points. Some LwDITA features require a newer DITA-OT version.
 
 # Install
 
