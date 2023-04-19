@@ -2,7 +2,7 @@
 
 In addition to the [MDITA](./MDITA-Syntax-Reference.md) format for [Lightweight DITA][LwDITA], the Markdown parser included in the `org.lwdita` plug-in also supports additional constructs to represent DITA content in Markdown as described in this syntax reference.
 
-Thw _Markdown DITA_ format uses [CommonMark] as the underlying markup language.
+The _Markdown DITA_ format uses [CommonMark] as the underlying markup language.
 
 To add a Markdown topic to a DITA publication, create a topic reference in your map and set the `@format` attribute to `markdown` so the toolkit will recognize the source file as Markdown and convert it to DITA:
 
