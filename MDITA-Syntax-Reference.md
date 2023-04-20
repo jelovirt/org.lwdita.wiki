@@ -159,6 +159,8 @@ baz
 <p>foo<?linebreak?>baz</p>
 ```
 
+LwDITA plug-in contains extensions for HTML5 and PDF outputs to generate the line break.
+
 ### Links
 
 The format of local link targets is detected based on file name extension. The following extensions are treated as DITA files:
