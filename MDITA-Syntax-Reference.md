@@ -219,11 +219,13 @@ Key reference can be used with [shortcut reference links]:
 
 ```markdown
 [key]
+[link text][key]
 ![image-key]
 ```
 
 ```xml
 <xref keyref="key"/>
+<xref keyref="key">link text</xref>
 <image keyref="image-key"/>
 ```
 
