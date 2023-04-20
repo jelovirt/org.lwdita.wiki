@@ -370,3 +370,4 @@ workflow: review
 [Markdown]: https://daringfireball.net/projects/markdown/
 [CommonMark]: https://commonmark.org/ 'CommonMark'
 [MultiMarkdown]: https://fletcherpenney.net/multimarkdown/ 'MultiMarkdown'
+[shortcut reference links]: https://spec.commonmark.org/0.30/#shortcut-reference-link
