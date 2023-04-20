@@ -199,7 +199,7 @@ Table cells may only contain inline content and column spans; block content and 
 
 Notes can be written using [admonition extension](https://squidfunk.github.io/mkdocs-material/reference/admonitions/) of Material for MkDocs.
 
-```md
+```markdown
 !!! note
 
     Note content.
@@ -213,7 +213,7 @@ Notes can be written using [admonition extension](https://squidfunk.github.io/mk
 
 Different note types can be defined by changing the type qualifier.
 
-```md
+```markdown
 !!! info
 
     Info content.
