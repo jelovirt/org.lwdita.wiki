@@ -4,7 +4,7 @@ It is designed for users who want to write structured content with the minimum o
 
 The _MDITA_ format uses [CommonMark] as the underlying markup language.
 
-The MDITA parser included in the `org.lwdita` plug-in provides preliminary support for the MDITA _“Extended profile”_ and additional Markdown constructs as described in this syntax reference.
+The MDITA parser included in the `org.lwdita` plug-in provides preliminary support for MDITA and additional Markdown constructs as described in this syntax reference.
 
 To apply LwDITA-specific processing to Markdown topics, set the `@format` attribute to `mdita`:
 
@@ -18,7 +18,7 @@ In this case, the first paragraph in the topic will be treated as a short descri
 
 ## MDITA Syntax
 
-The MDITA parser processes topics according to the MDITA _“Extended profile”_ proposed for LwDITA.
+The MDITA parser processes topics according to the MDITA _“Extended profile”_ proposed for LwDITA. The _"Core profile"_ can be enabled for custom parser configurations.
 
 > **Note**
 >
