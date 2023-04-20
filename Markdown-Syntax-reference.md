@@ -227,7 +227,7 @@ Different note types can be defined by changing the type qualifier.
 
 ## Markdown DITA Map Syntax
 
-> Since LwDITA 5.1, requires DITA-OT 4.1 or newer.
+> Since 5.1, requires DITA-OT 4.1 or newer.
 
 DITA Map documents in Markdown syntax are written using [schema] for maps:
 
