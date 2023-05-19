@@ -22,47 +22,47 @@ The `$schema` key must be the first key in the YAML header.
 
 ### DITA topic
 
-* `urn:oasis:names:tc:dita:xsd:topic.xsd`
-* `urn:oasis:names:tc:dita:xsd:topic.rng`
+- `urn:oasis:names:tc:dita:xsd:topic.xsd`
+- `urn:oasis:names:tc:dita:xsd:topic.rng`
 
 ### DITA concept
 
-* `urn:oasis:names:tc:dita:xsd:concept.xsd`
-* `urn:oasis:names:tc:dita:xsd:concept.rng`
+- `urn:oasis:names:tc:dita:xsd:concept.xsd`
+- `urn:oasis:names:tc:dita:xsd:concept.rng`
 
 ### DITA task
 
-* `urn:oasis:names:tc:dita:xsd:task.xsd`
-* `urn:oasis:names:tc:dita:xsd:task.rng`
+- `urn:oasis:names:tc:dita:xsd:task.xsd`
+- `urn:oasis:names:tc:dita:xsd:task.rng`
 
 ### DITA reference
 
-* `urn:oasis:names:tc:dita:xsd:reference.xsd`
-* `urn:oasis:names:tc:dita:xsd:reference.rng`
+- `urn:oasis:names:tc:dita:xsd:reference.xsd`
+- `urn:oasis:names:tc:dita:xsd:reference.rng`
 
 ### DITA map
 
-* `urn:oasis:names:tc:dita:xsd:map.xsd`
-* `urn:oasis:names:tc:dita:xsd:map.rng`
+- `urn:oasis:names:tc:dita:xsd:map.xsd`
+- `urn:oasis:names:tc:dita:xsd:map.rng`
 
 ### Lightweight DITA topic extended profile
 
-* `urn:oasis:names:tc:mdita:xsd:topic.xsd`
-* `urn:oasis:names:tc:mdita:rng:topic.rng`
-* `urn:oasis:names:tc:mdita:extended:xsd:topic.xsd`
-* `urn:oasis:names:tc:mdita:extended:rng:topic.rng`
+- `urn:oasis:names:tc:mdita:xsd:topic.xsd`
+- `urn:oasis:names:tc:mdita:rng:topic.rng`
+- `urn:oasis:names:tc:mdita:extended:xsd:topic.xsd`
+- `urn:oasis:names:tc:mdita:extended:rng:topic.rng`
 
 ### Lightweight DITA topic core profile
 
-* `urn:oasis:names:tc:mdita:core:xsd:topic.xsd`
-* `urn:oasis:names:tc:mdita:core:rng:topic.rng`
+- `urn:oasis:names:tc:mdita:core:xsd:topic.xsd`
+- `urn:oasis:names:tc:mdita:core:rng:topic.rng`
 
 ## Custom schema configuration
 
 Custom schema configurations are defined using [`Java ServiceLoader`](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/ServiceLoader.html). Service type interface [`com.elovirta.dita.markdown.SchemaProvider`](https://github.com/jelovirt/org.lwdita/blob/master/src/main/java/com/elovirta/dita/markdown/SchemaProvider.java) has two methods:
 
-* `isSupportedSchema(URI)` — check whether schema URI is supported by this provider.
-* `createMarkdownParser(URI)` — create [`MarkdownParser`](https://github.com/jelovirt/org.lwdita/blob/master/src/main/java/com/elovirta/dita/markdown/MarkdownParser.java) instance for given schema. We suggest returning a configured [`MarkdownParserImpl`](https://github.com/jelovirt/org.lwdita/blob/master/src/main/java/com/elovirta/dita/markdown/MarkdownParserImpl.java) instance.
+- `isSupportedSchema(URI)` — check whether schema URI is supported by this provider.
+- `createMarkdownParser(URI)` — create [`MarkdownParser`](https://github.com/jelovirt/org.lwdita/blob/master/src/main/java/com/elovirta/dita/markdown/MarkdownParser.java) instance for given schema. We suggest returning a configured [`MarkdownParserImpl`](https://github.com/jelovirt/org.lwdita/blob/master/src/main/java/com/elovirta/dita/markdown/MarkdownParserImpl.java) instance.
 
 ### Example
 

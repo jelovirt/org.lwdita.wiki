@@ -1,4 +1,4 @@
-MDITA is the [Lightweight DITA][LwDITA] authoring format based on [Markdown]. 
+MDITA is the [Lightweight DITA][LwDITA] authoring format based on [Markdown].
 
 It is designed for users who want to write structured content with the minimum of overhead, but who also want to take advantage of the reuse mechanisms associated with the DITA standard and the multi-channel publishing afforded by standard DITA tooling.
 
@@ -22,7 +22,7 @@ The MDITA parser processes topics according to the MDITA _“Extended profile”
 
 > **Note**
 >
-> Setting the `@format` attribute to `mdita` triggers stricter parsing than the more lenient approach that is applied to `markdown` documents. 
+> Setting the `@format` attribute to `mdita` triggers stricter parsing than the more lenient approach that is applied to `markdown` documents.
 
 MDITA files must be UTF-8 encoded.
 
@@ -78,7 +78,7 @@ Tables use [MultiMarkdown] table extension format:
 ```markdown
 | First Header | Second Header | Third Header |
 | ------------ | :-----------: | -----------: |
-| Content      |    *Cell*     |         Cell |
+| Content      |    _Cell_     |         Cell |
 | Content      |   **Cell**    |         Cell |
 ```
 
@@ -127,8 +127,8 @@ DITA Map documents in MDITA syntax need to use file name extension `mditamap`:
 ```markdown
 # Map title
 
-* [Topic title](topic.md)
-  * [Nested title](nested.md)
+- [Topic title](topic.md)
+  - [Nested title](nested.md)
 ```
 
 ```xml
@@ -197,7 +197,7 @@ An inline ![Alt](test.jpg).
 
 ![Alt](test.jpg)
 
-![Alt](test.jpg "Title")
+![Alt](test.jpg 'Title')
 ```
 
 ```xml
@@ -235,7 +235,7 @@ The following inline elements are supported:
 
 ```markdown
 **bold**
-*italic*
+_italic_
 `code`
 ~~strikethrough~~
 ```
@@ -252,10 +252,10 @@ The following inline elements are supported:
 Unordered can be marked up with either hyphen or asterisk:
 
 ```markdown
-*   one
-*   two
-    -   three
-    -   four
+- one
+- two
+  - three
+  - four
 ```
 
 ```xml
@@ -275,8 +275,8 @@ Ordered can be marked up with either number or number sign, followed by a period
 ```markdown
 1.  one
 2.  two
-    #.  three
-    #.  four
+    #. three
+    #. four
 ```
 
 ```xml
@@ -295,7 +295,7 @@ Definition lists use the [PHP Markdown Extra](https://michelf.com/projects/php-m
 
 ```markdown
 Term
-:   Definition.
+: Definition.
 ```
 
 ```xml

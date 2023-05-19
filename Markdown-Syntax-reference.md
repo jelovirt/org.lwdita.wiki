@@ -20,7 +20,7 @@ The Markdown DITA format supports additional constructs that are not included in
 
 > **Note**
 >
-> Setting the `@format` attribute to `markdown` triggers more lenient parsing than the stricter approach that is applied to `mdita` documents. 
+> Setting the `@format` attribute to `markdown` triggers more lenient parsing than the stricter approach that is applied to `mdita` documents.
 
 Markdown DITA files must be UTF-8 encoded.
 
@@ -159,7 +159,7 @@ Tables use [MultiMarkdown] table extension format:
 ```markdown
 | First Header | Second Header | Third Header |
 | ------------ | :-----------: | -----------: |
-| Content      |          *Long Cell*        ||
+| Content      |  _Long Cell_  |              |
 | Content      |   **Cell**    |         Cell |
 ```
 
@@ -238,8 +238,8 @@ $schema: urn:oasis:names:tc:dita:xsd:map.xsd
 
 # Map title
 
-* [Topic title](topic.md)
-  * [Nested title](nested.md)
+- [Topic title](topic.md)
+  - [Nested title](nested.md)
 ```
 
 ```xml
@@ -281,7 +281,7 @@ $schema: urn:oasis:names:tc:dita:xsd:map.xsd
 ---
 
 | [Help](topic.md)  |                           |
-|-------------------|---------------------------|
+| ----------------- | ------------------------- |
 | [Topic](topic.md) | [Reference](reference.md) |
 ```
 
@@ -361,7 +361,7 @@ An inline ![Alt](test.jpg).
 
 ![Alt](test.jpg)
 
-![Alt](test.jpg "Title")
+![Alt](test.jpg 'Title')
 ```
 
 ```xml
@@ -399,7 +399,7 @@ The following inline elements are supported:
 
 ```markdown
 **bold**
-*italic*
+_italic_
 `code`
 ~~strikethrough~~
 ```
@@ -416,10 +416,10 @@ The following inline elements are supported:
 Unordered can be marked up with either hyphen or asterisk:
 
 ```markdown
-*   one
-*   two
-    -   three
-    -   four
+- one
+- two
+  - three
+  - four
 ```
 
 ```xml
@@ -439,8 +439,8 @@ Ordered can be marked up with either number or number sign, followed by a period
 ```markdown
 1.  one
 2.  two
-    #.  three
-    #.  four
+    #. three
+    #. four
 ```
 
 ```xml
@@ -459,7 +459,7 @@ Definition lists use the [PHP Markdown Extra](https://michelf.com/projects/php-m
 
 ```markdown
 Term
-:   Definition.
+: Definition.
 ```
 
 ```xml
