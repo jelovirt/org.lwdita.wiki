@@ -307,6 +307,85 @@ $schema: urn:oasis:names:tc:dita:xsd:map.xsd
 </map>
 ```
 
+## HTML
+
+Raws HTML blocks are supported as with the limitation that all tags must be closed in the same HTML block.
+
+```markdown
+<figure>
+  <img src="image1.png">
+  <img src="image2.png">
+</figure>
+```
+
+```xml
+<fig>
+  <image href="image1.png"/>
+  <image href="image2.png"/>
+</fig>
+```
+
+HTML is converted to equivalent DITA.
+
+Due to current implementation limitation, if the tags are not opened in the same HTML block, the output will not be as expect.
+
+```markdown
+<figure>
+  <img src="image1.png">
+
+Interlaced Markdown.
+
+  <img src="image2.png">
+</figure>
+```
+
+```xml
+<fig>
+  <image href="image1.png"/>
+</fig>
+<p>Interlaced Markdown.</p>
+<image href="image2.png"/>
+```
+
+## DITA
+
+Raw DITA blocks are supported as with the limitation that all tags must be closed in the same DITA block.
+
+```markdown
+<sl>
+  <sli>
+    Simple list item
+  </sli>
+</sl>
+```
+
+```xml
+<sl>
+  <sli>
+    Simple list item
+  </sli>
+</sl>
+```
+
+Due to current implementation limitation, if the tags are not opened in the same DITA block, the output will not be as expect.
+
+```markdown
+<sl>
+  <sli>
+
+Simple list item
+
+  </sli>
+</sl>
+```
+
+```xml
+<sl>
+  <sli></sli>
+</sl>
+<p>Simple list item</p>
+```
+
 [Markdown]: https://daringfireball.net/projects/markdown/
 [CommonMark]: https://commonmark.org/ 'CommonMark'
 [LwDITA]: https://docs.oasis-open.org/dita/LwDITA/v1.0/cn01/LwDITA-v1.0-cn01.html
