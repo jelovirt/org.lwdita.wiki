@@ -112,3 +112,4 @@ The following configuration options can be specified in custom schemas:
 | `DitaRenderer.MDITA_CORE_PROFILE`       | `false` | Parse as MDITA core profile and convert to XDITA.                                                |
 | `DitaRenderer.MDITA_EXTENDED_PROFILE`   | `false` | Parse as MDITA extended profile and convert to XDITA.                                            |
 | `DitaRenderer.MAP`                      | `false` | Convert to DITA map.                                                                             |
+| `DitaRenderer.RAW_DITA`                 | `true`  | Support raw DITA in Markdown.                                                                             |
