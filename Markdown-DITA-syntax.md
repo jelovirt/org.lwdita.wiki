@@ -309,7 +309,7 @@ $schema: urn:oasis:names:tc:dita:xsd:map.xsd
 
 ## HTML
 
-Raws HTML blocks are supported as with the limitation that all tags must be closed in the same HTML block.
+Raws HTML blocks are supported with some limitations.
 
 ```markdown
 <figure>
@@ -327,25 +327,27 @@ Raws HTML blocks are supported as with the limitation that all tags must be clos
 
 HTML is converted to equivalent DITA.
 
-Due to current implementation limitation, if the tags are not opened in the same HTML block, the output will not be as expect.
+Current implementation has limitations:
 
-```markdown
-<figure>
-  <img src="image1.png">
+1. All open tags must be closed in the same DITA block. If the tags are not opened in the same DITA block, the output will not be as expect.
 
-Interlaced Markdown.
+    ```markdown
+    <figure>
+      <img src="image1.png">
 
-  <img src="image2.png">
-</figure>
-```
+    Interlaced Markdown.
 
-```xml
-<fig>
-  <image href="image1.png"/>
-</fig>
-<p>Interlaced Markdown.</p>
-<image href="image2.png"/>
-```
+      <img src="image2.png">
+    </figure>
+    ```
+    
+    ```xml
+    <fig>
+      <image href="image1.png"/>
+    </fig>
+    <p>Interlaced Markdown.</p>
+    <image href="image2.png"/>
+    ```
 
 ## DITA
 
