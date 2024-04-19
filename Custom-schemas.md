@@ -96,6 +96,7 @@ The following configuration options can be specified in custom schemas:
 | Static Field                    | Default | Description                                                                             |
 | ------------------------------- | ------- | --------------------------------------------------------------------------------------- |
 | `DitaRenderer.FIX_ROOT_HEADING` | `false` | If root heading is missing, generate based on `title` key from YAML header or filename. |
+| `DitaRenderer.RAW_DITA`                 | `true`  | Support raw DITA in Markdown.                                                   |
 
 ## Conversion to DITA
 
@@ -112,4 +113,3 @@ The following configuration options can be specified in custom schemas:
 | `DitaRenderer.MDITA_CORE_PROFILE`       | `false` | Parse as MDITA core profile and convert to XDITA.                                                |
 | `DitaRenderer.MDITA_EXTENDED_PROFILE`   | `false` | Parse as MDITA extended profile and convert to XDITA.                                            |
 | `DitaRenderer.MAP`                      | `false` | Convert to DITA map.                                                                             |
-| `DitaRenderer.RAW_DITA`                 | `true`  | Support raw DITA in Markdown.                                                                             |
