@@ -349,7 +349,7 @@ Interlaced Markdown.
 
 ## DITA
 
-Raw DITA blocks are supported as with the limitation that all tags must be closed in the same DITA block.
+Raw DITA blocks are supported with some limitations.
 
 ```markdown
 <sl>
@@ -367,24 +367,27 @@ Raw DITA blocks are supported as with the limitation that all tags must be close
 </sl>
 ```
 
-Due to current implementation limitation, if the tags are not opened in the same DITA block, the output will not be as expect.
+Current implementation has limitations:
 
-```markdown
-<sl>
-  <sli>
+1. All open tags must be closed in the same DITA block. If the tags are not opened in the same DITA block, the output will not be as expect.
 
-Simple list item
-
-  </sli>
-</sl>
-```
-
-```xml
-<sl>
-  <sli></sli>
-</sl>
-<p>Simple list item</p>
-```
+    ```markdown
+    <sl>
+      <sli>
+    
+    Simple list item
+    
+      </sli>
+    </sl>
+    ```
+    
+    ```xml
+    <sl>
+      <sli></sli>
+    </sl>
+    <p>Simple list item</p>
+    ```
+2. DITA tables are not supported because of the tag name conflict with HTML.
 
 [Markdown]: https://daringfireball.net/projects/markdown/
 [CommonMark]: https://commonmark.org/ 'CommonMark'
