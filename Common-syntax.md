@@ -42,7 +42,7 @@ All other link targets detect the `format` from the file name extension and are 
 <xref href="http://www.example.com/test.html" format="html" scope="external">External</xref>
 ```
 
-Links to DITA or Markdown files use the [URI-based addressing] of DITA, not HTML5 linking. This means that [links to non-topic elements] follow the DITA syntax:
+Links to DITA or Markdown files use the [URI-based addressing] of DITA, not HTML5 linking. This means that [links to non-topic elements] follow the DITA fragment identifier syntax:
 
 ```markdown
 [Section](filename.md#topicId/sectionId)
