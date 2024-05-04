@@ -309,7 +309,7 @@ $schema: urn:oasis:names:tc:dita:xsd:map.xsd
 
 ## HTML
 
-Raws HTML blocks are supported with some limitations.
+Raw HTML blocks are supported with some limitations.
 
 ```markdown
 <figure>
@@ -325,11 +325,13 @@ Raws HTML blocks are supported with some limitations.
 </fig>
 ```
 
-HTML is converted to equivalent DITA.
+HTML elements are converted to the equivalent DITA elements.
 
-Current implementation has limitations:
+The current implementation has several limitations:
 
-1. All open tags must be closed in the same DITA block. If the tags are not opened in the same DITA block, the output will not be as expect.
+1. All open tags must be closed in the same block.
+
+   If the tags are not opened in the same block, the output will not be as expected. (Close any open block tags before adding empty lines.)
 
    ```markdown
    <figure>
@@ -369,9 +371,11 @@ Raw DITA blocks are supported with some limitations.
 </sl>
 ```
 
-Current implementation has limitations:
+The current implementation has several limitations:
 
-1. All open tags must be closed in the same DITA block. If the tags are not opened in the same DITA block, the output will not be as expect.
+1. All open tags must be closed in the same DITA block.
+
+   If the tags are not opened in the same block, the output will not be as expected. (Close any open block tags before adding empty lines.)
 
    ```markdown
    <sl>
@@ -391,6 +395,8 @@ Current implementation has limitations:
    ```
 
 2. DITA tables are not supported because of the tag name conflict with HTML.
+
+   (Use the [MultiMarkdown] table extension format, or HTML tables instead.)
 
 [Markdown]: https://daringfireball.net/projects/markdown/
 [CommonMark]: https://commonmark.org/ 'CommonMark'
