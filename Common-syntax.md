@@ -248,4 +248,3 @@ workflow: review
 [YAML]: https://www.yaml.org/ 'YAML'
 [URI-based addressing]: http://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/uri-based-addressing.html
 [links to non-topic elements]: http://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part3-all-inclusive/archSpec/base/uri-based-addressing.html#uri-based-addressing__non-topic-with-uri
-

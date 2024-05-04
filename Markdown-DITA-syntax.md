@@ -331,23 +331,23 @@ Current implementation has limitations:
 
 1. All open tags must be closed in the same DITA block. If the tags are not opened in the same DITA block, the output will not be as expect.
 
-    ```markdown
-    <figure>
-      <img src="image1.png">
+   ```markdown
+   <figure>
+     <img src="image1.png">
 
-    Interlaced Markdown.
+   Interlaced Markdown.
 
-      <img src="image2.png">
-    </figure>
-    ```
-    
-    ```xml
-    <fig>
-      <image href="image1.png"/>
-    </fig>
-    <p>Interlaced Markdown.</p>
-    <image href="image2.png"/>
-    ```
+     <img src="image2.png">
+   </figure>
+   ```
+
+   ```xml
+   <fig>
+     <image href="image1.png"/>
+   </fig>
+   <p>Interlaced Markdown.</p>
+   <image href="image2.png"/>
+   ```
 
 ## DITA
 
@@ -373,22 +373,23 @@ Current implementation has limitations:
 
 1. All open tags must be closed in the same DITA block. If the tags are not opened in the same DITA block, the output will not be as expect.
 
-    ```markdown
-    <sl>
-      <sli>
-    
-    Simple list item
-    
-      </sli>
-    </sl>
-    ```
-    
-    ```xml
-    <sl>
-      <sli></sli>
-    </sl>
-    <p>Simple list item</p>
-    ```
+   ```markdown
+   <sl>
+     <sli>
+
+   Simple list item
+
+     </sli>
+   </sl>
+   ```
+
+   ```xml
+   <sl>
+     <sli></sli>
+   </sl>
+   <p>Simple list item</p>
+   ```
+
 2. DITA tables are not supported because of the tag name conflict with HTML.
 
 [Markdown]: https://daringfireball.net/projects/markdown/
