@@ -272,7 +272,7 @@ $schema: urn:oasis:names:tc:dita:xsd:map.xsd
 </map>
 ```
 
-Note that unlike in XML DITA, Markdown doesn't support defining a key in topic reference.
+Note that unlike in XML DITA, Markdown doesn't support defining keys in topic references.
 
 ## Relationship tables
 
