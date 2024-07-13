@@ -272,6 +272,8 @@ $schema: urn:oasis:names:tc:dita:xsd:map.xsd
 </map>
 ```
 
+Note that unlike in XML DITA, Markdown doesn't support defining a key in topic reference.
+
 ## Relationship tables
 
 Relationship tables are tables with links inside cells.
